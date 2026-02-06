@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MRBcomputer - IT Consulting & Support for Bay Area Small Businesses</title>
+    <meta name="description" content="Professional IT consulting and support services for small businesses in the Bay Area, California. 15 years of experience in IT solutions, network support, and computer services.">
+    <meta name="keywords" content="IT support Bay Area, IT consulting California, small business IT, computer support, network support, Bay Area IT services">
+    <meta name="author" content="MRBcomputer">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MRBcomputer - IT Consulting & Support">
+    <meta property="og:description" content="15 years of IT solutions and support for Bay Area small businesses">
+    <meta property="og:url" content="https://mrbcomputer.com">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://mrbcomputer.com">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tech-icon {
+            position: absolute;
+            opacity: 0.15;
+            color: white;
+        }
+
+        .laptop-top-left {
+            top: 5%;
+            left: 5%;
+            width: 120px;
+            height: 120px;
+        }
+
+        .server-top-right {
+            top: 10%;
+            right: 8%;
+            width: 100px;
+            height: 100px;
+        }
+
+        .network-bottom-left {
+            bottom: 8%;
+            left: 10%;
+            width: 110px;
+            height: 110px;
+        }
+
+        .desktop-bottom-right {
+            bottom: 5%;
+            right: 5%;
+            width: 130px;
+            height: 130px;
+        }
+
+        .cable-middle-left {
+            top: 45%;
+            left: 2%;
+            width: 80px;
+            height: 80px;
+        }
+
+        .router-middle-right {
+            top: 50%;
+            right: 3%;
+            width: 90px;
+            height: 90px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5em;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #764ba2;
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        .experience {
+            color: #764ba2;
+            font-size: 0.95em;
+            font-weight: 600;
+            margin-bottom: 40px;
+            padding: 10px 20px;
+            background: #f7f3ff;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 25px;
+            background: #f7f7f7;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            font-size: 1.05em;
+        }
+
+        .contact-link:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .contact-form {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 2px solid #f0f0f0;
+        }
+
+        .form-title {
+            font-size: 1.3em;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #666;
+            font-weight: 500;
+            font-size: 0.9em;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1em;
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        .success-message {
+            display: none;
+            padding: 15px;
+            background: #4caf50;
+            color: white;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 40px 25px;
+            }
+
+            .logo {
+                font-size: 2em;
+            }
+
+            .subtitle {
+                font-size: 1.1em;
+            }
+
+            .tagline {
+                font-size: 1em;
+            }
+
+            .experience {
+                font-size: 0.85em;
+                padding: 8px 15px;
+            }
+
+            .tech-icon {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Tech Icons Background -->
+    <svg class="tech-icon laptop-top-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+        <line x1="2" y1="17" x2="22" y2="17"></line>
+        <line x1="8" y1="21" x2="16" y2="21"></line>
+        <line x1="12" y1="17" x2="12" y2="21"></line>
+    </svg>
+
+    <svg class="tech-icon server-top-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+        <line x1="6" y1="6" x2="6.01" y2="6"></line>
+        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+    </svg>
+
+    <svg class="tech-icon network-bottom-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="16" y="16" width="6" height="6" rx="1"></rect>
+        <rect x="2" y="16" width="6" height="6" rx="1"></rect>
+        <rect x="9" y="2" width="6" height="6" rx="1"></rect>
+        <path d="M12 8v4M12 16v-4m0 0H8m4 0h4"></path>
+    </svg>
+
+    <svg class="tech-icon desktop-bottom-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+        <line x1="8" y1="21" x2="16" y2="21"></line>
+        <line x1="12" y1="17" x2="12" y2="21"></line>
+    </svg>
+
+    <svg class="tech-icon cable-middle-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M4 9h16M4 15h16M10 3L8 21M16 3l-2 18"></path>
+    </svg>
+
+    <svg class="tech-icon router-middle-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="2" y="14" width="20" height="8" rx="2"></rect>
+        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+        <line x1="10" y1="18" x2="10.01" y2="18"></line>
+        <path d="M12 10v4M8 6l4 4 4-4"></path>
+    </svg>
+    <div class="card">
+        <div class="logo">MRBcomputer</div>
+        <div class="subtitle">IT Consulting</div>
+        <div class="tagline">IT Solutions & Support for Small Business</div>
+        <div class="experience">15 Years Experience • Serving the Bay Area, California</div>
+
+        <div class="contact-links">
+            <a href="tel:510-343-6302" class="contact-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                (510) 343-6302
+            </a>
+
+            <a href="mailto:contact@mrbcomputer.com" class="contact-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                contact@mrbcomputer.com
+            </a>
+        </div>
+
+        <div class="contact-form">
+            <div class="form-title">Get in Touch</div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+                <div class="success-message" id="successMessage">
+                    Thank you! We'll get back to you soon.
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // For Cloudflare Pages, you can either:
+            // 1. Use a service like Formspree, Web3Forms, or Getform
+            // 2. Use Cloudflare Workers to handle the form
+            // 3. Send to your own email service
+            
+            // This is a placeholder - replace with your actual form handling
+            console.log('Form submitted:', data);
+            
+            // Show success message
+            document.getElementById('successMessage').style.display = 'block';
+            this.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(function() {
+                document.getElementById('successMessage').style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
